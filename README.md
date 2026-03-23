@@ -1,1 +1,2 @@
 # claude-spendly
+# claude-spendly
